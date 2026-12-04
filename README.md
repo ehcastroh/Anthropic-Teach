@@ -40,7 +40,7 @@ Each homework notebook has `### YOUR CODE HERE ###` stubs and smoke tests. Compa
 matching notebook in `homework/solutions/` once you have tried it.
 
 - **01** - budget-capped multi-prompt pipeline, streaming with token counting, realtime vs.
-  batch decisions, and a Batches API round-trip over `assets/homework_wikipedia_snippets.json`.
+  batch decisions, and a Batches API round-trip over `assets/homework_sample_passages.json`.
 - **02** - retry-safe ticket triage, a `TicketTriager` class with a budget cap, pytest tests
   with a mocked client, and code review request classification.
 - **03** - calendar event schema, sentiment validator, a document summarizer trust boundary,
