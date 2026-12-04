@@ -164,3 +164,9 @@ billable.
 The `.md` walkthroughs inside `irl_examples/` show bash commands (`export`, `python3`,
 `PYTHONPATH=...`). On Windows, use the PowerShell forms above, run Python with `uv run python`,
 and set `PYTHONPATH` with `$env:PYTHONPATH = "..."` first.
+
+---
+
+## License
+
+Code is licensed under MIT (see `LICENSE`). Lesson text, diagrams and images are licensed under CC BY 4.0 (see `LICENSE-CONTENT`). Third-party data and materials stay under their original terms.

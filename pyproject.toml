@@ -7,6 +7,7 @@ description = "Three hands-on lessons on building with the Claude API: API mecha
 # interpreter lets uv silently resolve against a Python nobody actually runs.
 requires-python = ">=3.12"
 readme = "README.md"
+license = "MIT"
 
 # Runtime deps. Version pins verified against PyPI on 2026-09-02.
 dependencies = [
